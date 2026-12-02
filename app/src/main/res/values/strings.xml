@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مرآة محلية</string>
+    <string name="header_eyebrow">مشاركة شاشة على الشبكة المحلية</string>
+    <string name="badge_lan_only">LAN فقط</string>
+
+    <string name="hero_label">حالة الجلسة</string>
+    <string name="hero_local_banner">اتصال مباشر بين الجهازين؛ لا خادم أو وسيط سحابي</string>
+
+    <string name="status_title_idle">بانتظار اختيارك</string>
+    <string name="status_title_preparing">جارٍ التحضير</string>
+    <string name="status_title_waiting_peer">بانتظار اتصال المستقبل</string>
+    <string name="status_title_streaming">البث المباشر نشط</string>
+    <string name="status_title_discovering">جارٍ البحث محليًا</string>
+    <string name="status_title_error">تعذّر إتمام الجلسة</string>
+
+    <string name="status_default_choose_role">اختر دور هذا الجهاز للبدء</string>
+    <string name="status_role_sender_hint">سيبث هذا الجهاز الشاشة وصوت التطبيقات المسموح بالتقاطه.</string>
+    <string name="status_role_receiver_hint">اكتشف جهاز البث على شبكة Wi‑Fi المحلية.</string>
+    <string name="status_requesting_projection">وافق على مشاركة الشاشة في نافذة Android؛ يلزم تأكيد MediaProjection لكل جلسة…</string>
+    <string name="status_projection_denied">لم تتم الموافقة على تسجيل الشاشة.</string>
+    <string name="status_sender_waiting_peer">المُرسِل جاهز ويُعلَن عبر NSD/mDNS؛ افتح وضع الاستقبال على الجهاز الآخر واختر هذا الجهاز.</string>
+    <string name="status_sender_streaming">تم الاتصال بالمستقبل؛ يبث الجهاز الشاشة الآن عبر الشبكة المحلية.</string>
+    <string name="status_sender_no_audio_suffix"> إذن صوت التطبيقات غير ممنوح؛ يستمر الفيديو فقط.</string>
+    <string name="status_sender_no_notif_suffix"> قد لا يظهر إشعار البث في درج الإشعارات.</string>
+    <string name="status_discovering">جارٍ البحث عن أجهزة البث عبر NSD/mDNS محليًا…</string>
+    <string name="status_discovery_failed">تعذّر اكتشاف الأجهزة؛ تحقق من اتصال الجهازين بالشبكة نفسها.</string>
+    <string name="status_connecting_peer">جارٍ الاتصال بـ %1$s داخل الشبكة المحلية…</string>
+    <string name="status_session_stopped">تم إيقاف الجلسة وتحرير موارد الالتقاط والاتصال.</string>
+
+    <string name="section_choose_role">اختر دور هذا الجهاز</string>
+    <string name="role_sender_title">بث الشاشة</string>
+    <string name="role_sender_sub">شارك شاشة هذا الجهاز</string>
+    <string name="role_receiver_title">استقبال</string>
+    <string name="role_receiver_sub">اعرض بث الجهاز الآخر</string>
+
+    <string name="action_start_cast">ابدأ بث الشاشة</string>
+    <string name="action_stop_session">إيقاف الجلسة</string>
+    <string name="action_start_discovery">ابحث عن أجهزة البث</string>
+    <string name="action_stop_discovery">إيقاف البحث</string>
+
+    <string name="note_projection_title">موافقة Android لكل جلسة</string>
+    <string name="note_projection_body">MediaProjection يطلب موافقتك قبل كل بث. يظهر إشعار أثناء مشاركة الشاشة ويمكنك الإيقاف منه. لا يتجاوز التطبيق حظر الالتقاط الذي تفرضه التطبيقات.</string>
+
+    <string name="section_discovered_peers">الأجهزة المكتشفة</string>
+    <string name="peers_empty_discovering">لم يظهر جهاز بعد؛ تحقق من شبكة Wi‑Fi نفسها وعدم عزل الأجهزة.</string>
+    <string name="peers_empty_idle">ابدأ البحث لاكتشاف المرسِل عبر NSD/mDNS.</string>
+
+    <string name="limits_title">الصوت والخصوصية</string>
+    <string name="limits_bullet_1">• صوت التطبيقات يتطلب Android 10+ وإذن RECORD_AUDIO runtime من Android، رغم أن التطبيق لا يستخدم الميكروفون ولا يسجّل صوته.</string>
+    <string name="limits_bullet_2">• الإذن اختياري للبث: عند رفضه يستمر الفيديو فقط؛ وقد تمنع التطبيقات صوتها حتى مع الإذن.</string>
+    <string name="limits_bullet_3">• TCP مباشر داخل LAN فقط. النقل MVP غير مشفر ولا يضيف مصادقة جهاز؛ استخدم شبكة موثوقة.</string>
+
+    <string name="footer_native_ready">وحدة البث المحلية جاهزة (Android 10+ • NSD/mDNS • MediaProjection)</string>
+
+    <string name="dialog_audio_title">السماح بالتقاط صوت تشغيل التطبيقات</string>
+    <string name="dialog_audio_message">يتطلب Android إذن RECORD_AUDIO لواجهة AudioPlaybackCapture. يستخدمه التطبيق لالتقاط صوت تشغيل التطبيقات فقط؛ لا يفتح الميكروفون ولا يسجل صوتك.</string>
+    <string name="dialog_audio_continue">متابعة</string>
+    <string name="dialog_audio_video_only">فيديو فقط</string>
+
+    <string name="receiver_connecting">جارٍ الاتصال بالجهاز داخل الشبكة المحلية…</string>
+    <string name="receiver_connected">متصل ببث محلي</string>
+    <string name="receiver_connected_hint">إذا لم تظهر صورة، فقد يكون الالتقاط محجوبًا من التطبيق المصدر.</string>
+    <string name="receiver_disconnected">انقطع البث أو تعذذر الاتصال: %1$s</string>
+    <string name="receiver_decoder_error">تعذر تشغيل مفكك ترميز الفيديو: %1$s</string>
+    <string name="receiver_stop_button">إيقاف الاستقبال</string>
+    <string name="receiver_toggle_hud">إظهار أو إخفاء عناصر التحكم</string>
+
+    <string name="notification_channel_name">بث مرآة محلية</string>
+    <string name="notification_channel_desc">إشعار أثناء مشاركة الشاشة محليًا</string>
+    <string name="notification_title">مرآة محلية: مشاركة الشاشة</string>
+    <string name="notification_text">يبث هذا الجهاز داخل الشبكة المحلية فقط</string>
+    <string name="notification_action_stop">إيقاف</string>
+
+    <string name="cd_app_mark">شعار مرآة محلية</string>
+    <string name="cd_lan_badge">شبكة محلية فقط</string>
+    <string name="cd_phone_sender">جهاز الإرسال</string>
+    <string name="cd_signal_bridge">اتصال لاسلكي محلي</string>
+    <string name="cd_monitor_receiver">شاشة الاستقبال</string>
+    <string name="cd_local_shield">حماية الاتصال المحلي</string>
+    <string name="cd_connect_peer">الاتصال بالجهاز</string>
+</resources>
